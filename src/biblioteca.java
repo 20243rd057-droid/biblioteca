@@ -95,16 +95,16 @@ class Biblioteca {
     }
 
     public void verificarInventario() {
-        System.out.println("\n===== INVENTARIO DE LA BIBLIOTECA =====");
+        System.out.println("\n------ INVENTARIO DE LA BIBLIOTECA ------");
         for (Libro libro : libros) {
             String estado = libro.isDisponible() ? "DISPONIBLE" : "PRESTADO";
             System.out.println(libro + " | Estado: " + estado);
         }
-        System.out.println("=======================================\n");
+        System.out.println("----------------------------------------------\n");
     }
 
     public void listarDisponibles() {
-        System.out.println("\n===== LIBROS DISPONIBLES =====");
+        System.out.println("\n------------- LIBROS DISPONIBLES ---------");
         boolean encontrado = false;
         for (Libro libro : libros) {
             if (libro.isDisponible()) {
@@ -115,7 +115,7 @@ class Biblioteca {
         if (!encontrado) {
             System.out.println("No hay libros disponibles.");
         }
-        System.out.println("===============================\n");
+        System.out.println("--------------------------------\n");
     }
 
     public List<Libro> obtenerLibros() {
