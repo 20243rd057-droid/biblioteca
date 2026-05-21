@@ -8,11 +8,11 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         DateTimeFormatter formato = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
-        biblioteca.agregarLibro(new Libro("001", "Re:zero", "tappei nagatsuki"));
-        biblioteca.agregarLibro(new Libro("002", "Cien anos de soledad", "Emilio Marquez"));
-        biblioteca.agregarLibro(new Libro("003", "La divina comedia", "zack snyder"));
-        biblioteca.agregarLibro(new Libro("004", "La casa del tamalero", "Emi Gomez"));
-        biblioteca.agregarLibro(new Libro("005", "it", "Julio Cortazar"));
+        biblioteca.agregarLibro(new Libro("001", "Re:zero"));
+        biblioteca.agregarLibro(new Libro("002", "Cien anos de soledad"));
+        biblioteca.agregarLibro(new Libro("003", "La divina comedia"));
+        biblioteca.agregarLibro(new Libro("004", "La casa del tamalero"));
+        biblioteca.agregarLibro(new Libro("005", "it"));
 
         boolean continuar = true;
 
